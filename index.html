@@ -112,31 +112,55 @@
         <div class="carousel-viewport">
           <div class="carousel-track">
 
+            <!-- ─── CARD 1: Portfolio (real project) ─── -->
             <article class="project-card">
               <div class="card-top">
-                <span class="card-tag">Mobile App</span>
-                <span class="card-arrow">↗</span>
+                <span class="card-tag">Portfolio</span>
+                <span class="card-status card-status--live">● Live</span>
               </div>
               <div class="card-icon-wrap">
                 <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
-                  <rect x="5" y="2" width="14" height="20" rx="2"/>
-                  <line x1="9" y1="7" x2="15" y2="7"/>
-                  <line x1="9" y1="11" x2="15" y2="11"/>
-                  <line x1="9" y1="15" x2="12" y2="15"/>
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
                 </svg>
               </div>
-              <h3>Mobile Application</h3>
-              <p>A cross-platform mobile app built with React Native and a Node.js backend, focused on clean UX.</p>
+              <h3>Developer Portfolio</h3>
+              <p>My personal portfolio — built from scratch with HTML, CSS, and JavaScript. Features a dark/light theme, smooth JS carousel, Formspree contact form, and a fully styled resume page.</p>
               <div class="card-footer">
-                <span class="tech-tag">React Native</span>
-                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="card-links">
+                <!--
+                  Replace YOUR_GITHUB_USERNAME with your actual GitHub username.
+                  Once you push this project to GitHub and host it (GitHub Pages / Netlify),
+                  replace the live-demo href too.
+                -->
+                <a
+                  href="https://github.com/Shahemc/portfoliowk5"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="card-link card-link--github"
+                >
+                  <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.21c0 4.51 2.87 8.34 6.84 9.69.5.09.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.17-1.11-1.48-1.11-1.48-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0112 7.4c.85 0 1.7.12 2.5.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.21 10.21 0 0022 12.21C22 6.58 17.52 2 12 2z"/></svg>
+                  Source Code
+                </a>
+                <a
+                  href="#hero"
+                  class="card-link card-link--demo"
+                >
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  You're here!
+                </a>
               </div>
             </article>
 
-            <article class="project-card">
+            <!-- ─── CARD 2: Placeholder ─── -->
+            <article class="project-card project-card--placeholder">
               <div class="card-top">
-                <span class="card-tag">Web App</span>
-                <span class="card-arrow">↗</span>
+                <span class="card-tag">Coming Soon</span>
+                <span class="card-status card-status--wip">◌ In Progress</span>
               </div>
               <div class="card-icon-wrap">
                 <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
@@ -145,19 +169,30 @@
                   <line x1="12" y1="17" x2="12" y2="21"/>
                 </svg>
               </div>
-              <h3>Full-Stack Web App</h3>
-              <p>A full-stack application with MySQL database architecture and seamless front-end integration using PHP.</p>
+              <h3>Project Title</h3>
+              <p>A short description of what this project does and the problem it solves. Update when ready.</p>
               <div class="card-footer">
-                <span class="tech-tag">PHP</span>
-                <span class="tech-tag">MySQL</span>
-                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">Tech</span>
+                <span class="tech-tag">Stack</span>
+                <span class="tech-tag">Here</span>
+              </div>
+              <div class="card-links">
+                <a href="#" class="card-link card-link--github card-link--disabled" aria-disabled="true">
+                  <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.21c0 4.51 2.87 8.34 6.84 9.69.5.09.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.17-1.11-1.48-1.11-1.48-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0112 7.4c.85 0 1.7.12 2.5.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.21 10.21 0 0022 12.21C22 6.58 17.52 2 12 2z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="card-link card-link--demo card-link--disabled" aria-disabled="true">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
               </div>
             </article>
 
-            <article class="project-card">
+            <!-- ─── CARD 3: Placeholder ─── -->
+            <article class="project-card project-card--placeholder">
               <div class="card-top">
-                <span class="card-tag">Dashboard</span>
-                <span class="card-arrow">↗</span>
+                <span class="card-tag">Coming Soon</span>
+                <span class="card-status card-status--wip">◌ In Progress</span>
               </div>
               <div class="card-icon-wrap">
                 <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
@@ -167,18 +202,30 @@
                   <rect x="14" y="14" width="7" height="7" rx="1"/>
                 </svg>
               </div>
-              <h3>Analytics Dashboard</h3>
-              <p>Data-driven dashboard interface using Docker-based containerised environments and JavaScript.</p>
+              <h3>Project Title</h3>
+              <p>A short description of what this project does and the problem it solves. Update when ready.</p>
               <div class="card-footer">
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Tech</span>
+                <span class="tech-tag">Stack</span>
+                <span class="tech-tag">Here</span>
+              </div>
+              <div class="card-links">
+                <a href="#" class="card-link card-link--github card-link--disabled" aria-disabled="true">
+                  <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.21c0 4.51 2.87 8.34 6.84 9.69.5.09.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.17-1.11-1.48-1.11-1.48-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0112 7.4c.85 0 1.7.12 2.5.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.21 10.21 0 0022 12.21C22 6.58 17.52 2 12 2z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="card-link card-link--demo card-link--disabled" aria-disabled="true">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
               </div>
             </article>
 
-            <article class="project-card">
+            <!-- ─── CARD 4: Placeholder ─── -->
+            <article class="project-card project-card--placeholder">
               <div class="card-top">
-                <span class="card-tag">API</span>
-                <span class="card-arrow">↗</span>
+                <span class="card-tag">Coming Soon</span>
+                <span class="card-status card-status--wip">◌ Planned</span>
               </div>
               <div class="card-icon-wrap">
                 <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
@@ -186,18 +233,30 @@
                   <polyline points="8 6 2 12 8 18"/>
                 </svg>
               </div>
-              <h3>REST API Design</h3>
-              <p>Designed and implemented a RESTful API with authentication, rate-limiting, and full documentation.</p>
+              <h3>Project Title</h3>
+              <p>A short description of what this project does and the problem it solves. Update when ready.</p>
               <div class="card-footer">
-                <span class="tech-tag">Node.js</span>
-                <span class="tech-tag">REST</span>
+                <span class="tech-tag">Tech</span>
+                <span class="tech-tag">Stack</span>
+                <span class="tech-tag">Here</span>
+              </div>
+              <div class="card-links">
+                <a href="#" class="card-link card-link--github card-link--disabled" aria-disabled="true">
+                  <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.21c0 4.51 2.87 8.34 6.84 9.69.5.09.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.17-1.11-1.48-1.11-1.48-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0112 7.4c.85 0 1.7.12 2.5.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.21 10.21 0 0022 12.21C22 6.58 17.52 2 12 2z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="card-link card-link--demo card-link--disabled" aria-disabled="true">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
               </div>
             </article>
 
-            <article class="project-card">
+            <!-- ─── CARD 5: Placeholder ─── -->
+            <article class="project-card project-card--placeholder">
               <div class="card-top">
-                <span class="card-tag">Full Stack</span>
-                <span class="card-arrow">↗</span>
+                <span class="card-tag">Coming Soon</span>
+                <span class="card-status card-status--wip">◌ Planned</span>
               </div>
               <div class="card-icon-wrap">
                 <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
@@ -206,12 +265,22 @@
                   <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
                 </svg>
               </div>
-              <h3>Collaborative Platform</h3>
-              <p>Built in a peer-led team from the ground up — full database architecture and front-end integration.</p>
+              <h3>Project Title</h3>
+              <p>A short description of what this project does and the problem it solves. Update when ready.</p>
               <div class="card-footer">
-                <span class="tech-tag">PHP</span>
-                <span class="tech-tag">MySQL</span>
-                <span class="tech-tag">Git</span>
+                <span class="tech-tag">Tech</span>
+                <span class="tech-tag">Stack</span>
+                <span class="tech-tag">Here</span>
+              </div>
+              <div class="card-links">
+                <a href="#" class="card-link card-link--github card-link--disabled" aria-disabled="true">
+                  <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.21c0 4.51 2.87 8.34 6.84 9.69.5.09.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.17-1.11-1.48-1.11-1.48-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0112 7.4c.85 0 1.7.12 2.5.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.21 10.21 0 0022 12.21C22 6.58 17.52 2 12 2z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="card-link card-link--demo card-link--disabled" aria-disabled="true">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
               </div>
             </article>
 
@@ -305,10 +374,28 @@
 
       <div class="learning-grid">
 
+        <!-- Card 1: Portfolio Development -->
         <div class="learning-card learning-card--active">
           <div class="learning-status">
             <span class="status-dot status-dot--active"></span>
             <span class="status-label">In Progress</span>
+          </div>
+          <div class="learning-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Portfolio Development</h3>
+          <p>Designing and scaling a professional developer portfolio from the ground up using HTML, CSS, and JavaScript — focusing on clean architecture, responsive design, and polished UI.</p>
+          <div class="learning-bar-wrap">
+            <div class="learning-bar" data-progress="45"></div>
+          </div>
+          <span class="learning-pct">45% there</span>
+        </div>
+
+        <!-- Card 2: React & TypeScript -->
+        <div class="learning-card">
+          <div class="learning-status">
+            <span class="status-dot status-dot--planned"></span>
+            <span class="status-label">Up Next</span>
           </div>
           <div class="learning-icon">
             <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg>
@@ -316,27 +403,12 @@
           <h3>React &amp; TypeScript</h3>
           <p>Deepening my React knowledge with TypeScript for type-safe, scalable front-end architecture.</p>
           <div class="learning-bar-wrap">
-            <div class="learning-bar" data-progress="65"></div>
+            <div class="learning-bar" data-progress="10"></div>
           </div>
-          <span class="learning-pct">65% there</span>
+          <span class="learning-pct">Just started</span>
         </div>
 
-        <div class="learning-card">
-          <div class="learning-status">
-            <span class="status-dot status-dot--active"></span>
-            <span class="status-label">In Progress</span>
-          </div>
-          <div class="learning-icon">
-            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>
-          </div>
-          <h3>Docker &amp; DevOps</h3>
-          <p>Expanding beyond local containers into CI/CD pipelines, deployment workflows, and cloud infrastructure.</p>
-          <div class="learning-bar-wrap">
-            <div class="learning-bar" data-progress="50"></div>
-          </div>
-          <span class="learning-pct">50% there</span>
-        </div>
-
+        <!-- Card 3: Next.js -->
         <div class="learning-card">
           <div class="learning-status">
             <span class="status-dot status-dot--planned"></span>
@@ -348,7 +420,7 @@
           <h3>Next.js</h3>
           <p>Planning to build a full production app with Next.js to master server-side rendering and the App Router.</p>
           <div class="learning-bar-wrap">
-            <div class="learning-bar" data-progress="15"></div>
+            <div class="learning-bar" data-progress="10"></div>
           </div>
           <span class="learning-pct">Just started</span>
         </div>
@@ -358,7 +430,7 @@
       <div class="goal-banner">
         <div class="goal-icon">🎯</div>
         <div class="goal-text">
-          <strong>2025 Goal:</strong>
+          <strong>2026 Goal:</strong>
           Land my first full-time software developer role and ship at least two production-ready projects to GitHub.
         </div>
       </div>
@@ -450,32 +522,102 @@
             Shahemc13@gmail.com
           </p>
           <div class="contact-socials">
-            <a href="#" aria-label="GitHub" class="social-icon">
+            <a href="https://github.com/Shahemc" aria-label="GitHub" class="social-icon">
               <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.21c0 4.51 2.87 8.34 6.84 9.69.5.09.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.17-1.11-1.48-1.11-1.48-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0112 7.4c.85 0 1.7.12 2.5.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.21 10.21 0 0022 12.21C22 6.58 17.52 2 12 2z"/></svg>
             </a>
-            <a href="#" aria-label="LinkedIn" class="social-icon">
+            <a href="https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BbcM48LiWQoK0Nc7iwc4VzQ%3D%3D" aria-label="LinkedIn" class="social-icon">
               <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M4.98 3.5A2.49 2.49 0 002.5 6a2.49 2.49 0 002.48 2.5A2.49 2.49 0 007.46 6 2.49 2.49 0 004.98 3.5zM2.5 9.5h5v11h-5zm7.5 0h4.8v1.5h.07c.67-1.27 2.3-2.6 4.73-2.6 5.06 0 6 3.33 6 7.66V20.5h-5v-4.36c0-1.04-.02-2.38-1.45-2.38-1.45 0-1.67 1.13-1.67 2.3v4.44h-5v-11z"/></svg>
             </a>
-            <a href="#" aria-label="Instagram" class="social-icon">
+            <!-- <a href="#" aria-label="Instagram" class="social-icon">
               <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
-            </a>
+            </a> -->
           </div>
         </div>
 
-        <form class="contact-form" action="#" method="post">
+        <!--
+          FORMSPREE SETUP (takes 5 min, free):
+          1. Go to https://formspree.io and create a free account
+          2. Click "New Form", name it "Portfolio Contact"
+          3. Copy your form endpoint — looks like: https://formspree.io/f/abcdefgh
+          4. Replace YOUR_FORMSPREE_ID below with just the ID part (e.g. abcdefgh)
+          That's it — submissions land in your Shahemc13@gmail.com inbox.
+        -->
+        <form
+          class="contact-form"
+          id="contact-form"
+          action="https://formspree.io/f/YOUR_FORMSPREE_ID"
+          method="POST"
+        >
+          <!-- Formspree honeypot — blocks spam bots -->
+          <input type="text" name="_gotcha" style="display:none" />
+
           <div class="field-group">
-            <label for="f-name">Your Name</label>
-            <input id="f-name" type="text" name="name" placeholder="Jane Smith" autocomplete="name" />
+            <label for="f-name">Your Name <span class="required">*</span></label>
+            <input
+              id="f-name"
+              type="text"
+              name="name"
+              placeholder="Jane Smith"
+              autocomplete="name"
+              required
+            />
           </div>
+
           <div class="field-group">
-            <label for="f-email">Email Address</label>
-            <input id="f-email" type="email" name="email" placeholder="jane@example.com" autocomplete="email" />
+            <label for="f-email">Email Address <span class="required">*</span></label>
+            <input
+              id="f-email"
+              type="email"
+              name="email"
+              placeholder="jane@example.com"
+              autocomplete="email"
+              required
+            />
           </div>
+
           <div class="field-group">
             <label for="f-company">Company <span class="optional">(optional)</span></label>
-            <input id="f-company" type="text" name="company" placeholder="Acme Corp" />
+            <input
+              id="f-company"
+              type="text"
+              name="company"
+              placeholder="Acme Corp"
+            />
           </div>
-          <button class="btn-send" type="submit">Send Message &nbsp;→</button>
+
+          <div class="field-group">
+            <label for="f-message">Message <span class="required">*</span></label>
+            <textarea
+              id="f-message"
+              name="message"
+              placeholder="Tell me about your project or opportunity..."
+              rows="4"
+              required
+            ></textarea>
+          </div>
+
+          <button class="btn-send" type="submit" id="submit-btn">
+            <span class="btn-text">Send Message &nbsp;→</span>
+            <span class="btn-loading" style="display:none">Sending...</span>
+          </button>
+
+          <!-- Success message — shown by JS after submission -->
+          <div class="form-success" id="form-success" style="display:none">
+            <div class="success-icon">✓</div>
+            <div class="success-text">
+              <strong>Message sent!</strong><br>
+              Thanks for reaching out — I'll get back to you within 24–48 hours.
+            </div>
+          </div>
+
+          <!-- Error message — shown if something goes wrong -->
+          <div class="form-error" id="form-error" style="display:none">
+            <div class="error-text">
+              Something went wrong. Please email me directly at
+              <a href="mailto:Shahemc13@gmail.com">Shahemc13@gmail.com</a>
+            </div>
+          </div>
+
         </form>
 
       </div>
@@ -490,10 +632,10 @@
       <span class="footer-logo">SC<span class="logo-dot">.</span></span>
       <span class="footer-copy">© 2025 Sha'hem Coates · Columbus, OH</span>
       <ul class="footer-socials">
-        <li><a href="#" aria-label="GitHub"><svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.21c0 4.51 2.87 8.34 6.84 9.69.5.09.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.17-1.11-1.48-1.11-1.48-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0112 7.4c.85 0 1.7.12 2.5.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.21 10.21 0 0022 12.21C22 6.58 17.52 2 12 2z"/></svg></a></li>
-        <li><a href="#" aria-label="LinkedIn"><svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M4.98 3.5A2.49 2.49 0 002.5 6a2.49 2.49 0 002.48 2.5A2.49 2.49 0 007.46 6 2.49 2.49 0 004.98 3.5zM2.5 9.5h5v11h-5zm7.5 0h4.8v1.5h.07c.67-1.27 2.3-2.6 4.73-2.6 5.06 0 6 3.33 6 7.66V20.5h-5v-4.36c0-1.04-.02-2.38-1.45-2.38-1.45 0-1.67 1.13-1.67 2.3v4.44h-5v-11z"/></svg></a></li>
-        <li><a href="#" aria-label="Instagram"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg></a></li>
-        <li><a href="#" aria-label="Facebook"><svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a></li>
+        <li><a href="https://github.com/Shahemc" aria-label="GitHub"><svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.21c0 4.51 2.87 8.34 6.84 9.69.5.09.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.17-1.11-1.48-1.11-1.48-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0112 7.4c.85 0 1.7.12 2.5.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.21 10.21 0 0022 12.21C22 6.58 17.52 2 12 2z"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BbcM48LiWQoK0Nc7iwc4VzQ%3D%3D" aria-label="LinkedIn"><svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M4.98 3.5A2.49 2.49 0 002.5 6a2.49 2.49 0 002.48 2.5A2.49 2.49 0 007.46 6 2.49 2.49 0 004.98 3.5zM2.5 9.5h5v11h-5zm7.5 0h4.8v1.5h.07c.67-1.27 2.3-2.6 4.73-2.6 5.06 0 6 3.33 6 7.66V20.5h-5v-4.36c0-1.04-.02-2.38-1.45-2.38-1.45 0-1.67 1.13-1.67 2.3v4.44h-5v-11z"/></svg></a></li>
+        <!-- <li><a href="#" aria-label="Instagram"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg></a></li>
+        <li><a href="#" aria-label="Facebook"><svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a></li> -->
       </ul>
     </div>
   </footer>

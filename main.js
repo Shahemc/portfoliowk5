@@ -229,7 +229,76 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     }, { threshold: 0.3 });
 
-    bars.forEach(function (b) { barObs.observe(b); });
+    bars.forEach(function (b) { barObs.observe(b); 
+
+  /* ────────────────────────────────────────────────────
+     7. CONTACT FORM — Formspree AJAX submission
+     Intercepts the native submit, posts to Formspree via
+     fetch(), shows success or error message in-page.
+     The user never leaves or reloads the page.
+  ──────────────────────────────────────────────────── */
+  var contactForm  = document.getElementById('contact-form');
+  var submitBtn    = document.getElementById('submit-btn');
+  var btnText      = submitBtn ? submitBtn.querySelector('.btn-text')    : null;
+  var btnLoading   = submitBtn ? submitBtn.querySelector('.btn-loading') : null;
+  var successMsg   = document.getElementById('form-success');
+  var errorMsg     = document.getElementById('form-error');
+
+  if (contactForm) {
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault(); /* stop normal form POST */
+
+      /* ── Validate required fields ── */
+      var name    = contactForm.querySelector('#f-name').value.trim();
+      var email   = contactForm.querySelector('#f-email').value.trim();
+      var message = contactForm.querySelector('#f-message').value.trim();
+
+      if (!name || !email || !message) {
+        /* Browser native validation handles this via required attr,
+           but this is a JS safety net */
+        return;
+      }
+
+      /* ── Show loading state ── */
+      submitBtn.disabled = true;
+      if (btnText)    btnText.style.display    = 'none';
+      if (btnLoading) btnLoading.style.display = 'inline';
+      if (successMsg) successMsg.style.display = 'none';
+      if (errorMsg)   errorMsg.style.display   = 'none';
+
+      /* ── Submit to Formspree via fetch ── */
+      fetch(contactForm.action, {
+        method:  'POST',
+        headers: { 'Accept': 'application/json' },
+        body:    new FormData(contactForm)
+      })
+      .then(function (response) {
+        if (response.ok) {
+          /* SUCCESS */
+          contactForm.reset();
+          if (successMsg) successMsg.style.display = 'flex';
+          if (errorMsg)   errorMsg.style.display   = 'none';
+        } else {
+          /* SERVER ERROR */
+          if (errorMsg)   errorMsg.style.display   = 'block';
+          if (successMsg) successMsg.style.display = 'none';
+        }
+      })
+      .catch(function () {
+        /* NETWORK ERROR */
+        if (errorMsg)   errorMsg.style.display   = 'block';
+        if (successMsg) successMsg.style.display = 'none';
+      })
+      .finally(function () {
+        /* Restore button */
+        submitBtn.disabled = false;
+        if (btnText)    btnText.style.display    = 'inline';
+        if (btnLoading) btnLoading.style.display = 'none';
+      });
+    });
+  }
+
+});
   }
 
 

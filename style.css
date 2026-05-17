@@ -1023,3 +1023,188 @@ footer {
 
   #back-to-top { bottom: 1.25rem; right: 1.25rem; width: 2.4rem; height: 2.4rem; }
 }
+
+/* ── Textarea (contact form message field) ────────────── */
+.field-group textarea {
+  width: 100%;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: .88rem;
+  padding: .65rem .9rem;
+  outline: none;
+  resize: vertical;
+  min-height: 110px;
+  line-height: 1.6;
+  transition: border-color .2s, box-shadow .2s;
+}
+.field-group textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-dim);
+}
+.field-group textarea::placeholder { color: var(--text-muted); opacity: .55; }
+
+/* Required star */
+.required {
+  color: var(--accent-lt);
+  font-weight: 700;
+  margin-left: 2px;
+}
+
+/* ── Form success message ─────────────────────────────── */
+.form-success {
+  display: flex;
+  align-items: flex-start;
+  gap: .85rem;
+  padding: 1rem 1.25rem;
+  background: rgba(34,197,94,.1);
+  border: 1px solid rgba(34,197,94,.3);
+  border-radius: 8px;
+  animation: fadeInUp .4s ease;
+}
+
+.success-icon {
+  width: 1.75rem; height: 1.75rem;
+  border-radius: 50%;
+  background: #22c55e;
+  color: #fff;
+  display: grid; place-items: center;
+  font-size: .85rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.success-text {
+  font-size: .84rem;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.success-text strong { color: #22c55e; }
+
+/* ── Form error message ───────────────────────────────── */
+.form-error {
+  padding: .9rem 1.1rem;
+  background: rgba(239,68,68,.08);
+  border: 1px solid rgba(239,68,68,.25);
+  border-radius: 8px;
+  animation: fadeInUp .4s ease;
+}
+
+.error-text {
+  font-size: .82rem;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.error-text a {
+  color: var(--accent-lt);
+  text-decoration: underline;
+}
+
+/* ── Sending state on button ──────────────────────────── */
+.btn-send:disabled {
+  opacity: .65;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   PROJECT CARD LINKS & STATUS BADGES
+═══════════════════════════════════════════════════════════ */
+
+/* Status badge — sits in card-top replacing the arrow */
+.card-status {
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  border-radius: 100px;
+  padding: .22rem .7rem;
+}
+
+.card-status--live {
+  color: #22c55e;
+  background: rgba(34,197,94,.12);
+  border: 1px solid rgba(34,197,94,.3);
+}
+
+.card-status--wip {
+  color: var(--text-muted);
+  background: var(--bg-card2);
+  border: 1px solid var(--border);
+}
+
+/* Link button row — sits below card-footer */
+.card-links {
+  display: flex;
+  gap: .5rem;
+  margin-top: .6rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--border);
+}
+
+.card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .38rem .85rem;
+  border-radius: 6px;
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-decoration: none;
+  transition: background .2s, color .2s, border-color .2s, transform .2s;
+  flex: 1;
+  justify-content: center;
+}
+
+/* GitHub button */
+.card-link--github {
+  background: var(--bg-card2);
+  border: 1px solid var(--border-mid);
+  color: var(--text);
+}
+
+.card-link--github:hover:not(.card-link--disabled) {
+  background: var(--white);
+  color: var(--bg);
+  border-color: var(--white);
+  transform: translateY(-2px);
+}
+
+/* Live demo button */
+.card-link--demo {
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  color: #fff;
+}
+
+.card-link--demo:hover:not(.card-link--disabled) {
+  background: var(--accent-lt);
+  border-color: var(--accent-lt);
+  transform: translateY(-2px);
+}
+
+/* Disabled state for placeholder cards */
+.card-link--disabled {
+  opacity: .35;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Placeholder card — slightly muted overall */
+.project-card--placeholder {
+  opacity: .75;
+}
+
+.project-card--placeholder:hover {
+  opacity: 1;
+}
